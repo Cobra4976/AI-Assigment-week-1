@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICT & Automotive E-Learning</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>ICT & Automotive Academy</h1>
+            <p>Master Technical Skills Online</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Home Page -->
+        <section id="homePage">
+            <h2>Available Courses</h2>
+            <div id="courseList" class="course-grid"></div>
+        </section>
+
+        <!-- Course Detail Page -->
+        <section id="courseDetail" class="hidden">
+            <button id="backBtn" class="back-btn">← Back to Courses</button>
+            <div class="course-header">
+                <h2 id="courseTitle"></h2>
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div id="progressFill" class="progress-fill"></div>
+                    </div>
+                    <span id="progressText">0% Complete</span>
+                </div>
+            </div>
+            <div id="lessonList" class="lesson-container"></div>
+            <button id="completeBtn" class="complete-btn">Mark Course as Completed</button>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 ICT & Automotive Academy. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
